@@ -1,0 +1,35 @@
+{
+  "date": "2027-02-27",
+  "liturgical": {
+    "status": "ok",
+    "source": "antiochian",
+    "feasts": [
+      "Saturday of Prodigal Son"
+    ],
+    "saints": [
+      "Procopius the Confessor of Decapolis",
+      "Ephraim of Katounakia",
+      "Raphael of Brooklyn",
+      "Stephen the Monk",
+      "Gelasios the Actor and Martyr of Heliopolis",
+      "Nesios the Martyr"
+    ],
+    "summary_title": "Procopius the Confessor of Decapolis, Ephraim of Katounakia, Raphael of Brooklyn, Stephen the Monk, Gelasios the Actor and Martyr of Heliopolis, Nesios the Martyr",
+    "stories": [],
+    "fasting": null,
+    "readings": [
+      {
+        "display": "St. Paul's First Letter to Timothy 6:11-16",
+        "text": "Timothy, my son, aim at righteousness, godliness, faith, love, steadfastness, gentleness. Fight the good fight of the faith; take hold of the eternal life to which you were called when you made the good confession in the presence of many witnesses. In the presence of God who gives life to all things, and of Christ Jesus who in his testimony before Pontius Pilate made the good confession, I charge you to keep the commandment unstained and free from reproach until the appearing of our Lord Jesus Christ; and this will be made manifest at the proper time by the blessed and only Sovereign, and King of kings and Lord of lords, who alone has immortality and dwells in unapproachable light, whom no man has ever seen or can see. To him be honor and eternal dominion. Amen."
+      },
+      {
+        "display": "Luke 20:46-47; 21:1-4",
+        "text": "The Lord said to his disciples, \"Beware of the scribes, who like to go about in long robes, and love salutations in the market places and the best seats in the synagogues and the places of honor at feasts, who devour widows' houses and for a pretense make long prayers. They will receive the greater condemnation.\" He looked up and saw the rich putting their gifts into the treasury; and he saw a poor widow put in two copper coins. And he said, \"Truly, I tell you, this poor widow has put in more than all of them; for they all contributed out of their abundance, but she out of her poverty put in all the living that she had.\" Having said this, he proclaimed, \"He who has ears let him hear.\""
+      }
+    ],
+    "service_texts": [],
+    "synaxarion": null,
+    "great_feast": null
+  },
+  "events": []
+}
