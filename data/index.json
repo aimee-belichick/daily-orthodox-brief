@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-03T07:11:09.249404-06:00",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T13:39:20.818700-06:00",
+  "today": "2026-12-04",
   "available_dates": [
-    "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
@@ -99,14 +98,15 @@
     "2027-02-28",
     "2027-03-01",
     "2027-03-02",
-    "2027-03-03"
+    "2027-03-03",
+    "2027-03-04"
   ],
   "last_successful": {
-    "liturgical": "2026-12-03T07:11:09.249404-06:00",
+    "liturgical": "2026-12-04T13:39:20.818700-06:00",
     "parish_events": "2026-12-03T07:11:09.249404-06:00",
     "bulletin": "2026-12-03T07:11:09.249404-06:00",
     "fasting_calendar": "2026-12-03T07:11:09.249404-06:00",
-    "prayer_list": "2026-12-03T07:11:09.249404-06:00"
+    "prayer_list": "2026-12-04T13:39:20.818700-06:00"
   },
   "links": {
     "parish_calendar": "https://www.constantinehelen.com/calendar/",
@@ -191,9 +191,9 @@
   },
   "status": {
     "liturgical_ok": true,
-    "parish_events_ok": true,
-    "bulletin_ok": true,
-    "fasting_calendar_ok": true,
+    "parish_events_ok": false,
+    "bulletin_ok": false,
+    "fasting_calendar_ok": false,
     "prayer_list_ok": true
   }
 }
