@@ -40,5 +40,24 @@
       "is_pascha": false
     }
   },
-  "events": []
+  "events": [
+    {
+      "title": "Royal Hours for Nativity",
+      "start": "2026-12-24 10:00:00",
+      "end": "2026-12-24 11:00:00",
+      "url": "https://www.constantinehelen.com/event/royal-hours-for-nativity/"
+    },
+    {
+      "title": "Festal Orthros for Nativity",
+      "start": "2026-12-24 18:00:00",
+      "end": "2026-12-24 19:00:00",
+      "url": "https://www.constantinehelen.com/event/festal-orthros-for-nativity/"
+    },
+    {
+      "title": "Divine Liturgy for Nativity",
+      "start": "2026-12-24 19:00:00",
+      "end": "2026-12-24 20:30:00",
+      "url": "https://www.constantinehelen.com/event/divine-liturgy-for-nativity/"
+    }
+  ]
 }
