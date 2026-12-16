@@ -65,5 +65,18 @@
       "is_pascha": false
     }
   },
-  "events": []
+  "events": [
+    {
+      "title": "Pan-Orthodox Great Blessing of Waters",
+      "start": "2027-01-09 11:00:00",
+      "end": "2027-01-09 14:30:00",
+      "url": "https://www.constantinehelen.com/event/pan-orthodox-great-blessing-of-waters/"
+    },
+    {
+      "title": "Great Vespers & Confessions",
+      "start": "2027-01-09 17:00:00",
+      "end": "2027-01-09 18:00:00",
+      "url": "https://www.constantinehelen.com/event/great-vespers-confessions-2/2027-01-09/"
+    }
+  ]
 }

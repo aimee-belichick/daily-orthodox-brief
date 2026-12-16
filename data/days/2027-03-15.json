@@ -43,5 +43,18 @@
     "synaxarion": null,
     "great_feast": null
   },
-  "events": []
+  "events": [
+    {
+      "title": "Great Lent Begins",
+      "start": "2027-03-15 00:00:00",
+      "end": "2027-03-15 23:59:59",
+      "url": "https://www.constantinehelen.com/event/great-lent-begins-3/"
+    },
+    {
+      "title": "AA Meeting",
+      "start": "2027-03-15 08:00:00",
+      "end": "2027-03-15 17:00:00",
+      "url": "https://www.constantinehelen.com/event/aa-meeting/2027-03-15/"
+    }
+  ]
 }

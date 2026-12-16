@@ -47,5 +47,12 @@
       "is_pascha": false
     }
   },
-  "events": []
+  "events": [
+    {
+      "title": "Great Vespers & Confessions",
+      "start": "2027-01-02 17:00:00",
+      "end": "2027-01-02 18:00:00",
+      "url": "https://www.constantinehelen.com/event/great-vespers-confessions-2/2027-01-02/"
+    }
+  ]
 }

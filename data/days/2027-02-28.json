@@ -30,5 +30,18 @@
     "synaxarion": null,
     "great_feast": null
   },
-  "events": []
+  "events": [
+    {
+      "title": "Matins (Orthros)",
+      "start": "2027-02-28 09:00:00",
+      "end": "2027-02-28 10:00:00",
+      "url": "https://www.constantinehelen.com/event/matins-orthros/2027-02-28/"
+    },
+    {
+      "title": "Divine Liturgy",
+      "start": "2027-02-28 10:00:00",
+      "end": "2027-02-28 11:30:00",
+      "url": "https://www.constantinehelen.com/event/divine-liturgy/2027-02-28/"
+    }
+  ]
 }
