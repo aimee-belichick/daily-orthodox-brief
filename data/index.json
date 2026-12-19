@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-18T10:39:17.721310-06:00",
-  "today": "2026-12-18",
+  "generated_at": "2026-12-19T09:44:19.963302-06:00",
+  "today": "2026-12-19",
   "available_dates": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
@@ -99,19 +98,20 @@
     "2027-03-15",
     "2027-03-16",
     "2027-03-17",
-    "2027-03-18"
+    "2027-03-18",
+    "2027-03-19"
   ],
   "last_successful": {
-    "liturgical": "2026-12-18T10:39:17.721310-06:00",
-    "parish_events": "2026-12-18T10:39:17.721310-06:00",
-    "bulletin": "2026-12-18T10:39:17.721310-06:00",
-    "fasting_calendar": "2026-12-18T10:39:17.721310-06:00",
-    "prayer_list": "2026-12-18T10:39:17.721310-06:00"
+    "liturgical": "2026-12-19T09:44:19.963302-06:00",
+    "parish_events": "2026-12-19T09:44:19.963302-06:00",
+    "bulletin": "2026-12-19T09:44:19.963302-06:00",
+    "fasting_calendar": "2026-12-19T09:44:19.963302-06:00",
+    "prayer_list": "2026-12-19T09:44:19.963302-06:00"
   },
   "links": {
     "parish_calendar": "https://www.constantinehelen.com/calendar/",
-    "bulletin_pdf": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-6-2026.pdf",
-    "bulletin_posted": "2026-12-04T16:35:16",
+    "bulletin_pdf": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-20-2026-2.pdf",
+    "bulletin_posted": "2026-12-18T16:32:13",
     "fasting_calendar_pdf": "https://antiochianprodsa.blob.core.windows.net/liturgicalinstructions/2026%20Fasting%20Calendar.pdf"
   },
   "prayer_list": {
@@ -124,7 +124,9 @@
       "Mary",
       "Jordan",
       "Fr. John",
-      "Elaine"
+      "Elaine",
+      "Breck",
+      "Anna and child"
     ],
     "military": [
       "Jack",
@@ -156,10 +158,6 @@
       "Tyler",
       "Cazz",
       "Jaiden",
-      "Isabella",
-      "Will",
-      "Dylan",
-      "Caleb",
       "Chris",
       "Oskar",
       "Daniel",
@@ -173,6 +171,7 @@
       "Daxton",
       "Marina",
       "Marie",
+      "Dawn",
       "Viane",
       "Seriah",
       "Elleyna",
@@ -186,9 +185,18 @@
       "Neel",
       "Lourdes",
       "Scout",
-      "Haley"
+      "Haley",
+      "Lauren",
+      "Cooper",
+      "Josie",
+      "Melisa",
+      "Damian",
+      "Briar",
+      "Josh",
+      "Titus",
+      "Aimee"
     ],
-    "source_bulletin_url": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-6-2026.pdf"
+    "source_bulletin_url": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-20-2026-2.pdf"
   },
   "status": {
     "liturgical_ok": true,
