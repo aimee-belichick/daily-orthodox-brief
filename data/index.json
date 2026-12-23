@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-22T11:53:19.753679-06:00",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T11:47:05.537908-06:00",
+  "today": "2026-12-23",
   "available_dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -99,19 +98,20 @@
     "2027-03-19",
     "2027-03-20",
     "2027-03-21",
-    "2027-03-22"
+    "2027-03-22",
+    "2027-03-23"
   ],
   "last_successful": {
-    "liturgical": "2026-12-22T11:53:19.753679-06:00",
-    "parish_events": "2026-12-22T11:53:19.753679-06:00",
-    "bulletin": "2026-12-22T11:53:19.753679-06:00",
-    "fasting_calendar": "2026-12-22T11:53:19.753679-06:00",
-    "prayer_list": "2026-12-22T11:53:19.753679-06:00"
+    "liturgical": "2026-12-23T11:47:05.537908-06:00",
+    "parish_events": "2026-12-23T11:47:05.537908-06:00",
+    "bulletin": "2026-12-23T11:47:05.537908-06:00",
+    "fasting_calendar": "2026-12-23T11:47:05.537908-06:00",
+    "prayer_list": "2026-12-23T11:47:05.537908-06:00"
   },
   "links": {
     "parish_calendar": "https://www.constantinehelen.com/calendar/",
-    "bulletin_pdf": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-20-2026-2.pdf",
-    "bulletin_posted": "2026-12-18T16:32:13",
+    "bulletin_pdf": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-27-2026-2.pdf",
+    "bulletin_posted": "2026-12-22T14:25:15",
     "fasting_calendar_pdf": "https://antiochianprodsa.blob.core.windows.net/liturgicalinstructions/2026%20Fasting%20Calendar.pdf"
   },
   "prayer_list": {
@@ -126,7 +126,10 @@
       "Fr. John",
       "Elaine",
       "Breck",
-      "Anna and child"
+      "Anna and child",
+      "Nassif",
+      "Ralph & Family",
+      "Mark & Family"
     ],
     "military": [
       "Jack",
@@ -196,7 +199,7 @@
       "Titus",
       "Aimee"
     ],
-    "source_bulletin_url": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-20-2026-2.pdf"
+    "source_bulletin_url": "https://www.constantinehelen.com/wp-content/uploads/2026/12/SCH-BW-Bulletin-12-27-2026-2.pdf"
   },
   "status": {
     "liturgical_ok": true,
